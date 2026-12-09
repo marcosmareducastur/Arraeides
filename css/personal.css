@@ -1,0 +1,124 @@
+css
+.personal-container {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.personal-card {
+  background: rgba(248, 241, 229, 0.95);
+  border: 2px solid var(--color-arena-claro);
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(90, 70, 50, 0.15);
+}
+
+.personal-card h2 {
+  color: var(--color-arena-oscuro);
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.personal-card label {
+  color: var(--color-texto);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.personal-card .form-control {
+  background: var(--color-blanco);
+  border: 2px solid var(--color-arena-claro);
+  border-radius: 12px;
+  padding: 12px;
+  color: var(--color-texto);
+}
+
+.personal-card .form-control:focus {
+  border-color: var(--color-arena-oscuro);
+  box-shadow: 0 0 0 0.2rem rgba(184, 149, 106, 0.2);
+}
+
+.personal-btn {
+  background: var(--color-arena-oscuro);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 25px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.personal-btn:hover {
+  background: var(--color-texto);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.personal-card textarea {
+  min-height: 300px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.personal-counter {
+  color: var(--color-texto);
+  text-align: right;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.personal-status {
+  margin-top: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.personal-description {
+  color: var(--color-texto);
+}
+
+#editor {
+  display: none;
+}
+
+@media (max-width: 576px) {
+  .personal-container {
+    margin: 25px auto;
+  }
+
+  .personal-card {
+    padding: 22px;
+  }
+}
+.personal-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.personal-card {
+  width: 100%;
+  max-width: 850px;
+  box-sizing: border-box;
+}
+
+.personal-card form {
+  width: 100%;
+  max-width: 100%;
+}
+
+.personal-card .form-control {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.personal-card .personal-btn {
+  box-sizing: border-box;
+}
+
+.personal-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
